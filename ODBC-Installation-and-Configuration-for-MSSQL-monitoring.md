@@ -58,6 +58,7 @@ cat /etc/odbcinst.ini
 ```
 
 # Configuration:
+
 ``` bash
 sudo nano /etc/odbc.ini
 ```

@@ -84,6 +84,7 @@ TrustServerCertificate = yes
 Trace = yes
 TraceFile = /tmp/odbc_trace.log
 ```
-![](obsidian://open?vault=Doc&file=Drafts%2FImg%2FPasted%20image%2020250317143743.png)
+Put the macros on the MSSQL host machine:
+![image](https://github.com/user-attachments/assets/41cd60dd-f268-4e48-8cdc-815202948faf)
 
 

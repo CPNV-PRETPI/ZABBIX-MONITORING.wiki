@@ -57,7 +57,7 @@ to see the name of the driver:
 cat /etc/odbcinst.ini 
 ```
 
-Configuration:
+# Configuration:
 ``` bash
 sudo nano /etc/odbc.ini
 ```

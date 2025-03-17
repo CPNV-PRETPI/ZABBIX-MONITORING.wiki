@@ -24,7 +24,7 @@ source ~/.bashrc
 sudo apt-get install -y unixodbc-dev
 ```
 
-ODBC Configuration:
+# Grant monitoring permissions:
 
 ```sql
 -- create a zabbix user

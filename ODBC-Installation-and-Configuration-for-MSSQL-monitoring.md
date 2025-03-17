@@ -1,4 +1,4 @@
-ODBC Driver installation for Linux: <br>
+# ODBC Driver installation for Linux: <br>
 (This step has already been described earlier in Zabbix Installation)
 
 ```bash
